@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#183b20">
+<title>Nordestino Pizzaria Delivery</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="eyebrow">GLÓRIA DO GOITÁ • PERNAMBUCO</p>
+  <div class="sun">☀</div><h1>NORDESTINO</h1><h2>PIZZARIA DELIVERY</h2>
+  <p class="tagline">A melhor do interior</p>
+  <a class="button" href="#cardapio">Ver cardápio</a>
+</header>
+<main>
+<section class="intro"><h2>Faça seu pedido</h2><p>Escolha os sabores, adicione ao carrinho e envie seu pedido pelo WhatsApp.</p><p class="small">Os preços abaixo foram transcritos das imagens enviadas. Confirme disponibilidade e valores antes de divulgar.</p></section>
+<section id="cardapio" class="menu-section">
+<h2>🍕 Pizzas tradicionais</h2><p class="price-key">Média R$ 33,00 • Grande R$ 40,00</p>
+<div id="traditional" class="menu-grid"></div>
+</section>
+<section class="menu-section"><h2>🌵 Pizzas especiais</h2><p class="price-key">Camarão: M R$ 45,00 • G R$ 55,00 | Demais: M R$ 40,00 • G R$ 45,00</p><div id="special" class="menu-grid"></div></section>
+<section class="menu-section"><h2>🍫 Pizzas doces</h2><p class="price-key">Média R$ 33,00 • Grande R$ 40,00</p><div id="sweet" class="menu-grid"></div></section>
+<section class="menu-section"><h2>🧀 Adicionais de borda</h2><div id="edges" class="menu-grid"></div></section>
+<section class="menu-section"><h2>🥤 Bebidas</h2><div id="drinks" class="menu-grid"></div></section>
+<section class="cart menu-section">
+<h2>🛒 Seu carrinho</h2><div id="cart-items"><p class="small">Seu carrinho está vazio.</p></div>
+<div class="total">Total: <span id="total">R$ 0,00</span></div>
+<label for="customer">Seu nome</label><input id="customer" placeholder="Digite seu nome">
+<label for="address">Endereço para entrega</label><textarea id="address" rows="2" placeholder="Rua, número, bairro e referência"></textarea>
+<label for="payment">Forma de pagamento</label><select id="payment"><option>Pix</option><option>Dinheiro</option><option>Cartão</option></select>
+<label for="change">Troco para (se precisar)</label><input id="change" placeholder="Ex.: R$ 100,00">
+<button class="button full" id="send">Enviar pedido pelo WhatsApp</button>
+<p class="small">O pedido será enviado para o WhatsApp da pizzaria. A confirmação será feita pela equipe.</p>
+</section>
+<section class="contact"><h2>Nordestino Pizzaria Delivery</h2><p>📍 Glória do Goitá – PE</p><p>📞 (81) 99361-3802</p><p>Segunda: fechado<br>Terça a sábado: 18h às 22h<br>Domingo: 17h40 às 22h</p></section>
+</main><footer>© Nordestino Pizzaria Delivery</footer>
+<script src="app.js"></script>
+</body></html>
